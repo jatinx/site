@@ -1,2 +1,3 @@
-# site
-my site
+# my site
+
+Contains all files to publish stuff on my site.
